@@ -1,0 +1,148 @@
+export default function BengkelLasWebsite() { return ( <div className="min-h-screen bg-gray-100 text-gray-800"> {/* Header */} <header className="bg-black text-white shadow-lg"> <div className="max-w-7xl mx-auto flex justify-between items-center p-5"> <h1 className="text-2xl font-bold">Sentinel Steel</h1> <nav className="space-x-6 text-sm md:text-base"> <a href="#home" className="hover:text-yellow-400">Home</a> <a href="#layanan" className="hover:text-yellow-400">Layanan</a> <a href="#galeri" className="hover:text-yellow-400">Galeri</a> <a href="#kontak" className="hover:text-yellow-400">Kontak</a> </nav> </div> </header>
+
+{/* Hero Section */}
+  <section
+    id="home"
+    className="bg-[url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200')] bg-cover bg-center text-white"
+  >
+    <div className="bg-black/70 min-h-[500px] flex items-center justify-center px-6">
+      <div className="text-center max-w-3xl">
+        <h2 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
+          Sentinel Steel — Bengkel Las & Kanopi Modern
+        </h2>
+        <p className="text-lg md:text-xl mb-8 text-gray-200">
+          Melayani pembuatan kanopi minimalis, pagar modern, railing tangga, tralis, dan berbagai konstruksi besi dengan desain elegan, kuat, dan pengerjaan profesional.
+        </p>
+        <a
+          href="https://wa.me/6281234567890"
+          className="bg-yellow-500 hover:bg-yellow-600 text-black font-semibold px-8 py-4 rounded-2xl shadow-xl transition"
+        >
+          Konsultasi Gratis via WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {/* Services */}
+  <section id="layanan" className="py-20 bg-white">
+    <div className="max-w-7xl mx-auto px-6">
+      <div className="text-center mb-14">
+        <h3 className="text-4xl font-bold mb-4">Layanan Kami</h3>
+        <p className="text-gray-600 text-lg">
+          Sentinel Steel menghadirkan hasil pengerjaan rapi, modern, dan berkualitas untuk rumah, ruko, maupun bangunan komersial.
+        </p>
+      </div>
+
+      <div className="grid md:grid-cols-3 gap-8">
+        {[
+          {
+            title: 'Kanopi Modern',
+            desc: 'Kanopi minimalis modern dengan rangka hollow premium, spandek, alderon, dan desain elegan.'
+          },
+          {
+            title: 'Pagar & Tralis',
+            desc: 'Pembuatan pagar rumah modern, pintu besi, dan tralis dengan finishing rapi dan kuat.'
+          },
+          {
+            title: 'Railing Tangga',
+            desc: 'Railing tangga minimalis dan modern untuk rumah, kantor, dan bangunan usaha.'
+          }
+        ].map((item, index) => (
+          <div
+            key={index}
+            className="bg-gray-100 p-8 rounded-3xl shadow hover:shadow-2xl transition"
+          >
+            <h4 className="text-2xl font-bold mb-4">{item.title}</h4>
+            <p className="text-gray-600 leading-relaxed">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* Gallery */}
+  <section id="galeri" className="py-20 bg-gray-100">
+    <div className="max-w-7xl mx-auto px-6">
+      <div className="text-center mb-14">
+        <h3 className="text-4xl font-bold mb-4">Galeri Pekerjaan</h3>
+        <p className="text-gray-600 text-lg">
+          Beberapa hasil pengerjaan proyek Sentinel Steel dengan desain modern dan kualitas premium.
+        </p>
+      </div>
+
+      <div className="grid md:grid-cols-3 gap-6">
+        {[
+          'https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200',
+          'https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200',
+          'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1200'
+        ].map((img, index) => (
+          <div key={index} className="overflow-hidden rounded-3xl shadow-lg">
+            <img
+              src={img}
+              alt="Galeri"
+              className="w-full h-72 object-cover hover:scale-110 transition duration-500"
+            />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* Why Choose Us */}
+  <section className="py-20 bg-black text-white">
+    <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-10 text-center">
+      <div>
+        <h4 className="text-5xl font-bold text-yellow-400 mb-4">10+</h4>
+        <p className="text-lg">Tahun Pengalaman</p>
+      </div>
+      <div>
+        <h4 className="text-5xl font-bold text-yellow-400 mb-4">500+</h4>
+        <p className="text-lg">Proyek Selesai</p>
+      </div>
+      <div>
+        <h4 className="text-5xl font-bold text-yellow-400 mb-4">100%</h4>
+        <p className="text-lg">Pelanggan Puas</p>
+      </div>
+    </div>
+  </section>
+
+  {/* Contact */}
+  <section id="kontak" className="py-20 bg-white">
+    <div className="max-w-4xl mx-auto text-center px-6">
+      <h3 className="text-4xl font-bold mb-6">Hubungi Kami</h3>
+      <p className="text-gray-600 text-lg mb-8">
+        Kami siap survey lokasi, konsultasi desain, dan memberikan penawaran terbaik sesuai kebutuhan Anda.
+      </p>
+
+      <div className="space-y-4 text-lg">
+        <p>📍 Alamat: Jl. Pulau Singkep GG Damaido 11</p>
+        <p>📞 WhatsApp: 0821-8383-5761</p>
+        <p>🕒 Jam Operasional: Senin - Sabtu, 08.00 - 17.00</p>
+        <p>📸 Instagram: @canopy_lampung</p>
+        <p>🎵 TikTok: @seniman_seagama</p>
+      </div>
+
+      <a
+        href="https://wa.me/6281234567890"
+        className="inline-block mt-10 bg-green-500 hover:bg-green-600 text-white font-semibold px-10 py-4 rounded-2xl shadow-lg transition"
+      >
+        Chat Sekarang
+      </a>
+    </div>
+  </section>
+
+  {/* Footer */}
+  <footer className="bg-black text-gray-400 text-center py-6 text-sm">
+    © 2026 Sentinel Steel. Semua Hak Dilindungi.
+    <div className="mt-4 flex justify-center gap-6 text-base">
+      <a href="https://instagram.com/canopy_lampung" target="_blank" className="hover:text-yellow-400">
+        Instagram
+      </a>
+      <a href="https://tiktok.com/@seniman_seagama" target="_blank" className="hover:text-yellow-400">
+        TikTok
+      </a>
+    </div>
+  </footer>
+</div>
+
+); }
